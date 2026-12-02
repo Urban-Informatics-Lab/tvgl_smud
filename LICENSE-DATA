@@ -1,0 +1,13 @@
+The tables in data/ and results/ are released under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0).
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt them for any purpose, including commercially, provided
+you give appropriate credit. Please cite the paper; see CITATION.cff.
+
+This licence covers our assembly of these tables. The upstream datasets carry
+their own terms, which are reproduced in NOTICE; in particular the building
+footprints used to derive the solar drivers are OpenStreetMap data under the
+Open Database License, and the weather data require the Copernicus attribution
+given there.

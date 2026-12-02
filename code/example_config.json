@@ -1,0 +1,30 @@
+{
+  "run_name": "example_w4h",
+  "mixed_blocks": {
+    "pilot_building": "AptB",
+    "mode": "full",
+    "block_mode": "h4_week",
+    "data_folder": "path/to/building_csvs",
+    "file_pattern": "{apn}.csv",
+    "year": 2017,
+    "drivers": [
+      "temperature_c",
+      "humidity",
+      "wind_speed",
+      "total_solar_received",
+      "traffic_ml",
+      "traffic_fr",
+      "traffic_or"
+    ]
+  },
+  "tvgl_params": {
+    "penalty_function": "laplacian",
+    "cov_type": "centered",
+    "lambd": 0.02,
+    "beta": 0.1,
+    "eps": 0.003,
+    "roundup": 3,
+    "max_iter": 10000,
+    "processes": 1
+  }
+}

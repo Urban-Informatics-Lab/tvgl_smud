@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "Code and data for: What drives building electricity use? A multi-scale estimate of the conditional dependence using the time-varying graphical lasso"
+message: "If you use this software or data, please cite the paper."
+type: software
+authors:
+  - family-names: Ho
+    given-names: Chi On
+  - family-names: Jain
+    given-names: Rishee K.
+license: MIT
+repository-code: "https://github.com/Urban-Informatics-Lab/tvgl_smud"
+references:
+  - type: article
+    title: "Network inference via the time-varying graphical lasso"
+    authors:
+      - family-names: Hallac
+        given-names: David
+      - family-names: Park
+        given-names: Youngsuk
+      - family-names: Boyd
+        given-names: Stephen
+      - family-names: Leskovec
+        given-names: Jure
+    year: 2017
+    notes: "The method this software implements."

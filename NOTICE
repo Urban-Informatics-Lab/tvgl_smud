@@ -1,0 +1,28 @@
+Upstream data sources and their terms.
+
+ERA5 reanalysis
+    Copernicus Climate Change Service (C3S) Climate Data Store. Contains
+    modified Copernicus Climate Change Service information. Neither the
+    European Commission nor ECMWF is responsible for any use of the Copernicus
+    information or data in this work. Retrieved through the Open-Meteo
+    historical weather archive (Zippenfenig, 2024), CC BY 4.0.
+
+Caltrans Performance Measurement System (PeMS)
+    California Department of Transportation, publicly available.
+
+OpenStreetMap
+    Building footprints are (c) OpenStreetMap contributors, available under the
+    Open Database License. https://www.openstreetmap.org/copyright
+    No footprint geometry is redistributed here; the footprints were used to
+    derive facade azimuths and shadow fractions, which are themselves not
+    published.
+
+USFS Tree Canopy Cover
+    USDA Forest Service, publicly available.
+
+JRC Global Surface Water
+    Pekel, Cottam, Gorelick and Belward (2016), publicly available.
+
+Sacramento County Assessor
+    Public records. Only the attributes printed in Table 1 of the paper, plus
+    the two surroundings variables, are reproduced, under anonymized aliases.

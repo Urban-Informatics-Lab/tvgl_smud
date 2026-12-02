@@ -1,0 +1,15 @@
+# Pinned to the versions this release was produced and checked with.
+# Python 3.14.2; 3.11 or newer should work.
+numpy==2.4.1
+pandas==3.0.1
+matplotlib==3.10.8
+statsmodels==0.14.6
+scipy==1.17.1
+
+# Only needed to rebuild the driver data from its sources, which the paper's
+# figures do not require.
+# pvlib>=0.10
+# shapely>=2.0
+# geopandas>=0.14
+# earthengine-api>=0.1
+# requests>=2.31
